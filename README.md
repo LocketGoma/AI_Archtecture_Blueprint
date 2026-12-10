@@ -16,6 +16,7 @@ Unity/C# 2D 싱글플레이를 위한 엔진 설정, 외부 데이터 설계, AI
 | 변경 범위, 승인, AI 사용량 확인 | [공통 개발 규칙](docs/DevelopmentRules.md) |
 | 작업 분해, 실행, 중단·재개 | [작업 절차](docs/Workflow.md) · [작업 명세](docs/templates/Task.md) · [분해 양식](docs/templates/TaskBreakdown.md) |
 | 개인 작업 및 병렬 배정 | [AI 역할 지침](docs/Roles.md) |
+| 보조 스킬 탐색과 선택 설치 | [작업별 에이전트 스킬](docs/Skills.md) |
 | 도메인과 엔진 경계 설계 | [범용 아키텍처](docs/Architecture.md) · [Unity 가이드](docs/Unity.md) · [ADR 양식](docs/templates/ADR.md) |
 | 배포 환경과 플랫폼 의존 기능 확인 | [크로스플랫폼 개발](docs/CrossPlatform.md) |
 | 요구사항, 코드와 동작 점검 | [코드 리뷰](docs/Review.md) · [테스트와 검증](docs/Validation.md) |
