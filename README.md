@@ -1,1 +1,32 @@
-# AI_Archtecture_Blueprint
+# 싱글플레이 게임 개발 청사진
+
+Unity/C# 2D 싱글플레이를 위한 엔진 설정, 외부 데이터 설계, AI 협업 규약을 담는다. 게임의 장르, 규칙과 최초 배포 플랫폼은 기획이 들어오면 정한다. 공통 작업 규약과 설계 가이드는 다른 엔진 프로젝트에도 적용할 수 있다.
+
+## 시작하기
+
+1. [AGENTS.md](AGENTS.md)에서 적용 규칙과 현재 작업 위치를 확인한다.
+2. 새 프로젝트라면 [엔진 청사진](docs/EngineBlueprint.md)과 [초기화 가이드](docs/ProjectInitialization.md)를 열어 첫 빌드와 검증 범위를 정한다.
+3. 게임 데이터 작업이면 [외부 데이터 관리](docs/DataManagement.md)를 읽고 원본, 플레이 상태와 Unity 리소스 참조의 소유권을 정한다.
+4. 기존 작업을 이어받는 경우 [현재 작업](docs/WorkState.md)에서 작업 파일과 첫 행동을 찾아 실제 Git 변경을 확인한다.
+
+## 상황별 문서
+
+| 시점 | 참고 문서 |
+| --- | --- |
+| 변경 범위, 승인, AI 사용량 확인 | [공통 개발 규칙](docs/DevelopmentRules.md) |
+| 작업 분해, 실행, 중단·재개 | [작업 절차](docs/Workflow.md) · [작업 명세](docs/templates/Task.md) · [분해 양식](docs/templates/TaskBreakdown.md) |
+| 개인 작업 및 병렬 배정 | [AI 역할 지침](docs/Roles.md) |
+| 도메인과 엔진 경계 설계 | [범용 아키텍처](docs/Architecture.md) · [Unity 가이드](docs/Unity.md) · [ADR 양식](docs/templates/ADR.md) |
+| 배포 환경과 플랫폼 의존 기능 확인 | [크로스플랫폼 개발](docs/CrossPlatform.md) |
+| 요구사항, 코드와 동작 점검 | [코드 리뷰](docs/Review.md) · [테스트와 검증](docs/Validation.md) |
+
+문서나 템플릿을 다른 저장소에 복사할 때는 링크를 유지하고 `AGENTS.md`의 Orca 허브 경로를 해당 환경에 맞게 정리한다. 작업 상태와 설계 결정은 해당 프로젝트에서 새로 기록한다.
+
+## 이 저장소에서 선택한 추가 규약
+
+| 규약 | 이유 |
+| --- | --- |
+| 엔진 확인용 씬과 첫 빌드 프로필의 인수 검사 | 기능 작업 전에 씬 등록, 패키지 해석, 배포 경로 문제를 확인할 수 있다. |
+| 기본 외부 게임 정의는 UTF-8 JSON | 사람이 편집하고 AI와 Git으로 변경 내용을 검토하기 쉽다. 세부 원칙은 [외부 데이터 규약](docs/DataManagement.md)에 있다. |
+| 첫 배포 대상부터 실제 검증 | 필요한 모듈과 기기 비용을 먼저 확인하고 지원 범위를 사실대로 기록할 수 있다. |
+| 상태의 상세 내용은 작업 기록에, 시작 위치는 작업 인덱스에 둔다 | 다른 세션에서 읽을 파일을 바로 찾고 상태를 두 곳에 갱신하는 일을 줄인다. |
